@@ -1,0 +1,48 @@
+{
+  "player1": {
+    "left": "a",
+    "right": "d",
+    "jump": "w",
+    "crouch": "s",
+    "light_punch": "j",
+    "heavy_punch": "k",
+    "light_kick": "u",
+    "heavy_kick": "i",
+    "block": "space",
+    "special": "o",
+    "rage": "p",
+    "super": "q",
+    "dodge": "e",
+    "pause": "escape"
+  },
+  "player2": {
+    "left": "left",
+    "right": "right",
+    "jump": "up",
+    "crouch": "down",
+    "light_punch": "[1]",
+    "heavy_punch": "[2]",
+    "light_kick": "[4]",
+    "heavy_kick": "[5]",
+    "block": "[0]",
+    "special": "[6]",
+    "rage": "[9]",
+    "super": "[7]",
+    "dodge": "[3]",
+    "pause": "escape"
+  },
+  "player2_alternative": {
+    "light_punch": "f",
+    "heavy_punch": "g",
+    "light_kick": "t",
+    "heavy_kick": "y",
+    "block": "h",
+    "special": "b",
+    "rage": "v",
+    "super": "c",
+    "dodge": "r"
+  },
+  "player1_alternative": {
+    "block": "l"
+  }
+}

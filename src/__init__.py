@@ -1,0 +1,1 @@
+"""Shadow Instinct game package."""

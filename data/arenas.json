@@ -1,0 +1,6 @@
+{
+  "underground": {"name": "UNDERGROUND TOURNAMENT", "implemented": true},
+  "neon": {"name": "NEON CITY", "implemented": true},
+  "temple": {"name": "MOUNTAIN TEMPLE", "implemented": true},
+  "battlefield": {"name": "CRIMSON BATTLEFIELD", "implemented": true}
+}

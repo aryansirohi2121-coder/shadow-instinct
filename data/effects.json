@@ -1,0 +1,21 @@
+{
+  "particle_limit": 180,
+  "quality": {
+    "LOW": {"particles": 0.35, "shake": 0.35, "glow": false},
+    "MEDIUM": {"particles": 0.7, "shake": 0.7, "glow": true},
+    "HIGH": {"particles": 1.0, "shake": 1.0, "glow": true}
+  },
+  "impacts": {
+    "light_punch": {"color": [255, 206, 143], "particles": 8, "shake": 2, "hitstop": 0.0, "size": 18},
+    "heavy_punch": {"color": [255, 154, 82], "particles": 20, "shake": 7, "hitstop": 0.055, "size": 34},
+    "light_kick": {"color": [202, 228, 255], "particles": 11, "shake": 3, "hitstop": 0.0, "size": 23},
+    "heavy_kick": {"color": [255, 180, 100], "particles": 24, "shake": 8, "hitstop": 0.055, "size": 38},
+    "uppercut": {"color": [255, 200, 119], "particles": 20, "shake": 7, "hitstop": 0.055, "size": 33},
+    "super": {"color": [255, 100, 95], "particles": 32, "shake": 10, "hitstop": 0.10, "size": 47},
+    "block": {"color": [105, 195, 255], "particles": 10, "shake": 2, "hitstop": 0.0, "size": 23},
+    "perfect": {"color": [255, 236, 159], "particles": 16, "shake": 3, "hitstop": 0.0, "size": 30},
+    "guard_break": {"color": [255, 123, 78], "particles": 28, "shake": 9, "hitstop": 0.07, "size": 42},
+    "counter": {"color": [255, 245, 158], "particles": 18, "shake": 5, "hitstop": 0.04, "size": 29}
+  },
+  "knockout_hitstop": 0.12
+}

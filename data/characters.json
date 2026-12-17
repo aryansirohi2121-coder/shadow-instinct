@@ -1,0 +1,140 @@
+{
+  "demon": {
+    "name": "DEMON PRODIGY",
+    "subtitle": "THE RESTLESS FLAME",
+    "health": 1000,
+    "speed": 320,
+    "jump": 790,
+    "power": 1.0,
+    "color": [
+      222,
+      55,
+      67
+    ],
+    "accent": [
+      255,
+      177,
+      115
+    ],
+    "style": "MIXED MARTIAL ARTS",
+    "ability": "Demon Awakening",
+    "ultimate": "Demon Impact",
+    "attack_speed": 1.1,
+    "ability_type": "surge"
+  },
+  "apex": {
+    "name": "APEX WARRIOR",
+    "subtitle": "THE IRON STORM",
+    "health": 1150,
+    "speed": 255,
+    "jump": 740,
+    "power": 1.2,
+    "color": [
+      45,
+      119,
+      170
+    ],
+    "accent": [
+      118,
+      211,
+      235
+    ],
+    "style": "BRUTAL MARTIAL ARTS",
+    "ability": "Apex Instinct",
+    "ultimate": "Earthbreaker Strike",
+    "attack_speed": 0.86,
+    "ability_type": "power"
+  },
+  "assassin": {
+    "name": "SILENT ASSASSIN",
+    "subtitle": "THE PALE SHADOW",
+    "health": 900,
+    "speed": 345,
+    "jump": 800,
+    "power": 0.92,
+    "color": [
+      105,
+      94,
+      153
+    ],
+    "accent": [
+      203,
+      175,
+      255
+    ],
+    "style": "PRECISION MARTIAL ARTS",
+    "ability": "Phantom Step",
+    "ultimate": "Shadow Barrage",
+    "attack_speed": 1.14,
+    "ability_type": "evasion"
+  },
+  "titan": {
+    "name": "IRON TITAN",
+    "subtitle": "THE UNBREAKABLE",
+    "health": 1350,
+    "speed": 225,
+    "jump": 680,
+    "power": 1.15,
+    "color": [
+      103,
+      116,
+      111
+    ],
+    "accent": [
+      207,
+      214,
+      181
+    ],
+    "style": "WRESTLING",
+    "ability": "Iron Body",
+    "ultimate": "Titan Slam",
+    "attack_speed": 0.82,
+    "ability_type": "armor"
+  },
+  "master": {
+    "name": "ANCIENT MASTER",
+    "subtitle": "THE STILL DRAGON",
+    "health": 1050,
+    "speed": 280,
+    "jump": 740,
+    "power": 1.0,
+    "color": [
+      145,
+      125,
+      82
+    ],
+    "accent": [
+      239,
+      209,
+      129
+    ],
+    "style": "TRADITIONAL MARTIAL ARTS",
+    "ability": "Perfect Focus",
+    "ultimate": "Dragon Palm",
+    "attack_speed": 0.98,
+    "ability_type": "guard"
+  },
+  "rebel": {
+    "name": "LIGHTNING REBEL",
+    "subtitle": "THE BLUE COMET",
+    "health": 930,
+    "speed": 355,
+    "jump": 810,
+    "power": 0.95,
+    "color": [
+      55,
+      120,
+      185
+    ],
+    "accent": [
+      131,
+      234,
+      255
+    ],
+    "style": "KICKBOXING",
+    "ability": "Lightning Rush",
+    "ultimate": "Thunder Cyclone",
+    "attack_speed": 1.16,
+    "ability_type": "surge"
+  }
+}
